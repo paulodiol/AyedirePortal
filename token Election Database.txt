@@ -1,0 +1,3 @@
+Log in as Admin to Obtain JWT Token
+
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJhZG1pbiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc4OTcwOTk2MywiZXhwIjoxNzg5NzE3MTYzfQ.9gvyHULpVef13KyL8H6zET9wCLD8VmCkBWODc2RNXrw
