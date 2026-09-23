@@ -7,8 +7,11 @@ const bcrypt = require('bcrypt');
 const cors = require('cors');
 const helmet = require('helmet');
 const rateLimit = require('express-rate-limit');
+const path = require('path');
 
 const app = express();
+
+app.use(express.static(path.join(__dirname, 'public')));
 
 app.get('/health', async (req, res) => {
   try {

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tunog Election public information dashboard">
+  <title>Tunog Election | Public Desk</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="Tunog Election home">
+        <span class="brand-mark">T</span>
+        <span><strong>Tunog</strong><small>Election Desk</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#briefing">Briefing</a>
+        <a href="#stories">Stories</a>
+        <a href="#contact">Contact</a>
+        <button class="button button-dark" id="login-open" type="button">Admin sign in</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="briefing">
+      <div class="hero-copy">
+        <p class="eyebrow">AYEDIRE LGA / LIVE DESK</p>
+        <h1>Every unit.<br><em>Clearly heard.</em></h1>
+        <p class="hero-intro">A calm public view of election updates, field stories, and verified community information.</p>
+        <div class="hero-actions">
+          <a class="button button-accent" href="#stories">Read the latest <span aria-hidden="true">&rarr;</span></a>
+          <a class="text-link" href="#contact">Reach the desk</a>
+        </div>
+      </div>
+      <div class="hero-signal" aria-label="Polling unit coverage summary">
+        <div class="signal-ring"><span>67</span><small>units</small></div>
+        <p>Polling units<br><strong>mapped for Ayedire</strong></p>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Latest highlight">
+      <span class="ticker-label">ON THE RECORD</span>
+      <p id="ticker-text">Loading the latest public update...</p>
+      <span class="ticker-date" id="ticker-date"></span>
+    </section>
+
+    <section class="content-section" id="stories">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE PUBLIC DESK</p><h2>Latest from the field</h2></div>
+        <p class="section-note">Updates published by the election information team.</p>
+      </div>
+      <div class="story-grid" id="stories-grid">
+        <p class="loading">Gathering the latest stories...</p>
+      </div>
+    </section>
+
+    <section class="content-section split-section">
+      <div>
+        <div class="section-heading compact"><div><p class="eyebrow">IN FOCUS</p><h2>Community notices</h2></div></div>
+        <div class="notice-list" id="news-list"><p class="loading">Loading notices...</p></div>
+      </div>
+      <aside class="contact-panel" id="contact">
+        <p class="eyebrow">KEEP IN TOUCH</p>
+        <h2>Have an update from your unit?</h2>
+        <p>Send the public desk a clear note. Keep names, phone numbers, and other private voter information out of public messages.</p>
+        <a class="button button-dark" href="mailto:desk@tunogelection.example">Contact the desk <span aria-hidden="true">&rarr;</span></a>
+      </aside>
+    </section>
+
+    <section class="chat-section" aria-labelledby="chat-title">
+      <div><p class="eyebrow">OPEN CHANNEL</p><h2 id="chat-title">Desk conversation</h2><p class="muted">Questions and public messages from the community.</p></div>
+      <div class="chat-box">
+        <div class="chat-messages" id="chat-messages"><p class="loading">Loading messages...</p></div>
+        <form class="chat-form" id="chat-form">
+          <input id="chat-sender" name="sender" placeholder="Your name" maxlength="100" required>
+          <input id="chat-text" name="text" placeholder="Write a public message..." maxlength="1000" required>
+          <button class="button button-accent" type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>&copy; 2026 Tunog Election Desk</span><span>Public information, responsibly shared.</span></footer>
+
+  <dialog id="login-dialog" class="login-dialog">
+    <form method="dialog" class="login-card" id="login-form">
+      <button class="dialog-close" value="cancel" aria-label="Close sign in">&times;</button>
+      <p class="eyebrow">RESTRICTED AREA</p><h2>Admin sign in</h2><p class="muted">Use your authorized account to publish a desk update.</p>
+      <label>Username<input id="login-username" required autocomplete="username"></label>
+      <label>Password<input id="login-password" type="password" required autocomplete="current-password"></label>
+      <p class="form-error" id="login-error" role="alert"></p>
+      <button class="button button-dark" type="submit">Sign in</button>
+    </form>
+  </dialog>
+  <script src="/app.js" defer></script>
+</body>
+</html>
